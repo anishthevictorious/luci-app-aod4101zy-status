@@ -1,0 +1,13 @@
+{
+    "admin/status/aod4101zy": {
+        "title": "AOD4101ZY 5G",
+        "action": {
+            "type": "view",
+            "path": "aod4101zy/status"
+        },
+        "depends": {
+            "acl": [ "luci-app-aod4101zy-status" ]
+        },
+        "order": 12
+    }
+}
